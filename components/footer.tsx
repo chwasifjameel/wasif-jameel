@@ -23,6 +23,13 @@ const Footer = () => {
           >
             Toolsify
           </Link>
+          . The story behind{' '}
+          <Link
+            href="/better-cpl-story"
+            className="font-medium text-sky-600 hover:text-sky-700 underline decoration-sky-200"
+          >
+            Better CPL
+          </Link>
           .
         </p>
       </div>

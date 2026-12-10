@@ -1,39 +1,10 @@
-import Head from 'next/head';
-
-const URL = 'https://www.wasifjameel.com/better-cpl-story';
-const TITLE = 'BetterCPL: Same Ad Spend, More Leads – The Story Behind Better CPL';
-const DESC =
-  'The story behind BetterCPL – why lowering cost per lead is usually a landing page problem, and how rebuilding the page and proving the lift with an A/B test beats chasing cheaper clicks.';
-
 const linkClass =
   'text-sky-600 underline decoration-sky-200 hover:text-sky-700';
 
-export default function BetterCplStory() {
+export default function Body() {
   return (
     <>
-      <Head>
-        <title>{TITLE}</title>
-        <meta name="description" content={DESC} />
-        <meta
-          name="keywords"
-          content="BetterCPL, cost per lead, lower CPL, lead generation landing pages, A/B testing, conversion rate optimization"
-        />
-        <link rel="canonical" href={URL} />
-        <meta property="og:type" content="article" />
-        <meta property="og:title" content={TITLE} />
-        <meta property="og:description" content={DESC} />
-        <meta property="og:url" content={URL} />
-        <meta property="og:site_name" content="Wasif Jameel" />
-      </Head>
-      <div className="bg-white">
-        <article className="mx-auto max-w-3xl px-4 py-12">
           <header>
-            <p className="text-sm font-semibold tracking-wide text-sky-600 uppercase">
-              Story · Lead Generation
-            </p>
-            <h1 className="mt-2 text-3xl font-bold leading-tight text-gray-900">
-              Same Ad Spend, More Leads: The Story Behind BetterCPL
-            </h1>
             <p className="mt-4 text-gray-600">
               Ask most advertisers how to lower their cost per lead and the
               answer is about the ads: new creative, new audiences, a different
@@ -43,7 +14,7 @@ export default function BetterCplStory() {
                 href="https://bettercpl.com/"
                 className={linkClass}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
               >
                 BetterCPL
               </a>{' '}
@@ -150,15 +121,13 @@ export default function BetterCplStory() {
                 href="https://bettercpl.com/"
                 className={linkClass}
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
               >
                 BetterCPL
               </a>{' '}
               and ask for the free audit.
             </p>
           </section>
-        </article>
-      </div>
-    </>
+        </>
   );
 }

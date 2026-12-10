@@ -4,6 +4,7 @@ export default function DeepalS05ChanganAutoIslamabad() {
   return (
     <>
       <Head>
+        <meta name="robots" content="noindex, nofollow" />
         <title>
           I Paid Changan Auto Islamabad in Full for a Deepal S05. I Am Still
           Waiting.

@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /deepal-s05-changan-auto-islamabad
 
 Sitemap: https://www.wasifjameel.com/sitemap.xml

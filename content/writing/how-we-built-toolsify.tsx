@@ -1,48 +1,7 @@
-import Head from 'next/head';
-
-export default function HowToolsifyBuild() {
+export default function Body() {
   return (
     <>
-      <Head>
-        <title>
-          How We Built Toolsify – Free Developer Tools for Small Tedious Tasks
-        </title>
-        <meta
-          name="description"
-          content="The founder story behind Toolsify – why we built a free collection of developer tools that run in your browser: formatters, encoders, converters, and validators that ease small daily tasks without sending your data anywhere."
-        />
-        <meta
-          name="keywords"
-          content="Toolsify, developer tools, formatters, encoders, converters, validators, free online tools, JSON beautifier, HTML to Markdown"
-        />
-        <link
-          rel="canonical"
-          href="https://www.wasifjameel.com/how-toolsify-build"
-        />
-        <meta property="og:type" content="article" />
-        <meta
-          property="og:title"
-          content="How We Built Toolsify – Free Developer Tools for Small Tedious Tasks"
-        />
-        <meta
-          property="og:description"
-          content="Why we built Toolsify: a free, browser-based collection of developer tools that ease small tedious tasks without server round-trips or sending your data away."
-        />
-        <meta
-          property="og:url"
-          content="https://www.wasifjameel.com/how-toolsify-build"
-        />
-        <meta property="og:site_name" content="Wasif Jameel" />
-      </Head>
-      <main className="mx-auto max-w-3xl px-4 py-12 prose prose-lg">
         <header>
-          <p className="text-sm font-semibold tracking-wide text-sky-600 uppercase">
-            Founder Story · Side Project
-          </p>
-          <h1 className="mt-2 text-3xl font-bold leading-tight text-gray-900">
-            How We Built Toolsify: Free Developer Tools for the Small Tedious
-            Tasks
-          </h1>
           <p className="mt-4 text-gray-600">
             Every day we were formatting JSON, converting HTML to Markdown,
             validating data, generating test IPs, or cleaning up text. Tiny
@@ -186,7 +145,6 @@ export default function HowToolsifyBuild() {
             </a>
           </p>
         </section>
-      </main>
-    </>
+      </>
   );
 }

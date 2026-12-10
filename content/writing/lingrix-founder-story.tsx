@@ -1,48 +1,7 @@
-import Head from "next/head";
-
-export default function JourneyOfLingrix() {
+export default function Body() {
   return (
     <>
-      <Head>
-        <title>
-          How We Built Lingrix – AI Website Translation &amp; Multilingual SEO
-        </title>
-        <meta
-          name="description"
-          content="The founder story behind Lingrix – how we built an AI website translation platform that turns any site into a fully localized, multilingual SEO-ready experience with zero code changes."
-        />
-        <meta
-          name="keywords"
-          content="Lingrix, AI website translation, multilingual SEO, website localization, hreflang, multilingual sitemaps"
-        />
-        <link
-          rel="canonical"
-          href="https://lingrix.com/joruney-of-lingrix"
-        />
-        <meta property="og:type" content="article" />
-        <meta
-          property="og:title"
-          content="How We Built Lingrix – AI Website Translation &amp; Multilingual SEO"
-        />
-        <meta
-          property="og:description"
-          content="The story of how we built Lingrix, an AI website translation platform that makes multilingual SEO effortless."
-        />
-        <meta
-          property="og:url"
-          content="https://lingrix.com/joruney-of-lingrix"
-        />
-        <meta property="og:site_name" content="Lingrix" />
-      </Head>
-      <main className="mx-auto max-w-3xl px-4 py-12 prose prose-lg">
       <header>
-        <p className="text-sm font-semibold tracking-wide text-sky-600 uppercase">
-          Founder Story · Product Deep Dive
-        </p>
-        <h1 className="mt-2 text-3xl font-bold leading-tight text-gray-900">
-          How We Built Lingrix: An AI Website Translation Platform for Real
-          Multilingual SEO
-        </h1>
         <p className="mt-4 text-gray-600">
           Making your website truly multilingual is still way harder than it
           should be. You don&apos;t just need translated words. You need
@@ -397,8 +356,6 @@ export default function JourneyOfLingrix() {
           </a>
         </p>
       </section>
-    </main>
     </>
   );
 }
-

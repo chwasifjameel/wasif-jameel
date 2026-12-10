@@ -1,11 +1,26 @@
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@1,900&family=Montserrat:wght@800&display=swap');
-
-
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --fg: #111111;
+  --muted: #5f5f66;
+  --border: #e7e5e4;
+  --accent: #4f46e5;
+  --accent-fg: #ffffff;
+}
+.dark {
+  --bg: #0c0c0d;
+  --surface: #161618;
+  --fg: #ededed;
+  --muted: #9a9aa3;
+  --border: #26262a;
+  --accent: #818cf8;
+  --accent-fg: #0c0c0d;
+  color-scheme: dark;
+}
 
 html,
 body {
@@ -15,67 +30,73 @@ body {
 * {
   box-sizing: border-box;
 }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
 
-
-
-
-
-  progress::-webkit-progress-bar {
-    background-color: #DBE1F1;
-    border-radius: 7px;
+/* Scroll reveal: subtle, disabled for reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .fade-in {
+    animation: fade-in 0.3s ease-out both;
   }
-  progress::-webkit-progress-value {
-    background-color: #3E4455;
-    border-radius: 7px;
-   
-  }
-
-  .img1:hover .imgHover{
-    display: block;
-  }
-
-  @keyframes App-logo-spin {
+  @keyframes fade-in {
     from {
-      transform: rotate(0deg);
+      opacity: 0;
+      transform: translateY(8px);
     }
     to {
-      transform: rotate(360deg);
+      opacity: 1;
+      transform: none;
     }
   }
-  
-    .gallery-cell {
-        height: 386px;
-        padding-right:15px;
-    }
-    @media (min-width: 300px) and (max-width: 420px) {
-        .gallery-cell {
-            height: 300px !important;
-            
-        }
-    }
-    
-    @media (max-width: 640px) {
-        .gallery-cell {
-            padding-right:0;
-        }
-    }
-  
-    .carousel__sliderLarge {
-        padding-left: 20%;
-        padding-right: 20%;
-    }
-  
-    /* gives us the illusion of spaces between the slides */
-    .carousel__inner-slideLarge {
-        width: calc(100% - 0px);
-        height: calc(100% - 0px);
-        left: 10px;
-        top: 10px;
-        
-    }
-  .carousel__slider{
-    height: 150px !important;
-  }
- .navBg{
-  background-color: #EDF1FD !important;
- }
+}
+
+/* Migrated story bodies were written with fixed light-theme utility classes.
+   These rules re-skin them with the site tokens (higher specificity wins). */
+.article-body {
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 720px;
+}
+.article-body p,
+.article-body li {
+  color: color-mix(in srgb, var(--fg) 86%, transparent);
+}
+.article-body h2 {
+  color: var(--fg);
+  font-family: 'Instrument Serif', Georgia, serif;
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.2;
+}
+.article-body h3 {
+  color: var(--fg);
+  font-weight: 600;
+  font-size: 1.25rem;
+}
+.article-body strong {
+  color: var(--fg);
+}
+.article-body a:not([class*='bg-']) {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.article-body a[class*='bg-'] {
+  background: var(--accent);
+  color: var(--accent-fg);
+  text-decoration: none;
+}
+.article-body ol,
+.article-body ul {
+  list-style: revert;
+}

@@ -45,7 +45,7 @@ function MyApp({ Component, pageProps }: AppProps) {
       <Script
         src="https://cdn.lingrix.com/script.js"
         defer
-        data-lingrix-id="4301b85d-3417-4153-ab40-7442b5e462b8"
+        data-lingrix-id="7b28465a-80b1-4d36-a2a9-2ab84affe1cd"
       />
 
       {/* <Script id="weglot" strategy="afterInteractive">

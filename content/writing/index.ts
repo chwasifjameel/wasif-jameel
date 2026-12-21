@@ -2,6 +2,9 @@ import { ComponentType } from 'react';
 import LingrixBody from './lingrix-founder-story';
 import ToolsifyBody from './how-we-built-toolsify';
 import BetterCplBody from './the-story-behind-bettercpl';
+import RedTrackBody, {
+  faq as redTrackFaq,
+} from './redtrack-developer-for-media-buyers';
 
 export type Post = {
   slug: string;
@@ -14,10 +17,25 @@ export type Post = {
   venture?: string; // venture slug
   // Optional canonical. Defaults to the page's own URL.
   canonical?: string;
+  faq?: { q: string; a: string }[];
   Body: ComponentType;
 };
 
 export const posts: Post[] = [
+  {
+    slug: 'redtrack-developer-for-media-buyers',
+    title:
+      'Hiring a RedTrack Developer: Custom Integrations, Postbacks and Server-Side Tracking for Media Buyers',
+    seoTitle: 'RedTrack Developer for Hire: Custom Integrations',
+    date: '2026-12-21',
+    excerpt:
+      'What a RedTrack developer actually does, where tracking setups break, and how to tell if you need one. From almost ten years of building performance marketing software.',
+    tags: ['Media buying', 'Engineering'],
+    readingTime: 5,
+    venture: 'bettercpl',
+    faq: redTrackFaq,
+    Body: RedTrackBody,
+  },
   {
     slug: 'the-story-behind-bettercpl',
     title: 'Same Ad Spend, More Leads: The Story Behind BetterCPL',

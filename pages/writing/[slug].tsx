@@ -43,6 +43,19 @@ export default function Article({ slug }: { slug: string }) {
             path,
             date: post.date,
           }),
+          ...(post.faq
+            ? [
+                {
+                  '@context': 'https://schema.org',
+                  '@type': 'FAQPage',
+                  mainEntity: post.faq.map((f) => ({
+                    '@type': 'Question',
+                    name: f.q,
+                    acceptedAnswer: { '@type': 'Answer', text: f.a },
+                  })),
+                },
+              ]
+            : []),
           breadcrumbJsonLd([
             { name: 'Writing', path: '/writing' },
             { name: post.title, path },

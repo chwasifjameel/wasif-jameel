@@ -1,0 +1,16 @@
+# Wasif Jameel
+
+> Full stack engineer and founder. Builds Lingrix (AI website translation and multilingual SEO), runs BetterCPL (landing page audits, rebuilds and A/B tests for lead-gen advertisers) and makes Toolsify (free browser-based developer tools).
+
+## Key pages
+- [Home](https://www.wasifjameel.com/): who I am and what I build
+- [Ventures](https://www.wasifjameel.com/ventures): Lingrix, BetterCPL and Toolsify
+- [Writing](https://www.wasifjameel.com/writing): founder stories and engineering notes
+- [RedTrack developer for media buyers](https://www.wasifjameel.com/writing/redtrack-developer-for-media-buyers): custom integrations, postbacks and server-side tracking
+- [Resume](https://www.wasifjameel.com/resume): experience, projects and skills
+- [Contact](https://www.wasifjameel.com/contact)
+
+## Related sites
+- [BetterCPL](https://bettercpl.com/)
+- [Lingrix](https://lingrix.com/)
+- [Toolsify](https://toolsify.dev/)

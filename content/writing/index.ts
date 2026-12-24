@@ -6,6 +6,10 @@ import RedTrackBody, {
   faq as redTrackFaq,
 } from './redtrack-developer-for-media-buyers';
 
+import SpoonboardBody, {
+  faq as spoonboardFaq,
+} from './spoonboard-software-for-private-chefs';
+
 export type Post = {
   slug: string;
   title: string;
@@ -22,6 +26,18 @@ export type Post = {
 };
 
 export const posts: Post[] = [
+  {
+    slug: 'spoonboard-software-for-private-chefs',
+    title: 'Spoonboard: Business Software for Independent Private Chefs',
+    seoTitle: 'Spoonboard: Software for Private Chefs',
+    date: '2026-12-24',
+    excerpt:
+      'Inquiries, diner preferences, agreements and events in one place: a look at Spoonboard, one-time purchase software for independent private chefs.',
+    tags: ['Spotlight'],
+    readingTime: 2,
+    faq: spoonboardFaq,
+    Body: SpoonboardBody,
+  },
   {
     slug: 'redtrack-developer-for-media-buyers',
     title:
